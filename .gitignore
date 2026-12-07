@@ -1,0 +1,22 @@
+# Workspace Eclipse (mantenuto localmente, escluso da Git)
+.metadata/
+
+# Output compilati Java (mantenuti localmente, esclusi da Git)
+**/bin/
+*.class
+
+# Cartelle di build generate
+**/target/
+**/build/
+
+# File temporanei e log
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# File generati dal sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
