@@ -84,7 +84,7 @@ Ogni cartella `ESxx_NomeProgetto` contiene il relativo progetto Eclipse e il cod
 | 20 | [CalculatorNewVersion](ES20_CalculatorNewVersion/README.md) | Calcolatrice grafica con libreria esterna `exp4j` per valutare espressioni matematiche. |
 | 21 | [NetworkInterface](ES21_NetworkInterface/README.md) | Esplorazione e gestione delle interfacce di rete disponibili nel sistema. |
 | 22 | [Resolve](ES22_Resolve/README.md) | Risoluzione concorrente di hostname attraverso thread e funzionalità di rete. |
-| 23 | [CountDown](ES23_CountDown/README.md) | Esercizio introduttivo alla comunicazione client-server TCP e alla gestione di un conto alla rovescia; i sorgenti ricevuti sono incompleti. |
+| 23 | [CountDown](ES23_CountDown/README.md) | Applicazione client-server TCP: il client invia il valore iniziale 100 e il server restituisce il conto alla rovescia fino a zero, gestendo ogni connessione tramite un thread dedicato. |
 | 24 | [LambdaExpressionExample](ES24_LambdaExpressionExample/README.md) | Interfaccia funzionale generica, espressioni lambda e trasformazione degli elementi di un array di stringhe. |
 | 25 | [SimpleGUI](ES25_SimpleGUI/README.md) | Interfaccia grafica Swing con campo di testo, pulsante, etichetta e gestione degli eventi. |
 | 26 | [SharedBufferSensors](ES26_SharedBufferSensors/README.md) | Cinque thread sensore generano valori casuali e li inseriscono in un buffer condiviso protetto da sincronizzazione. |
@@ -232,7 +232,7 @@ Each `ESxx_ProjectName` folder contains its Eclipse project and Java source code
 | 20 | [CalculatorNewVersion](ES20_CalculatorNewVersion/README.md) | A graphical calculator using the external `exp4j` library to evaluate mathematical expressions. |
 | 21 | [NetworkInterface](ES21_NetworkInterface/README.md) | Exploring and managing the network interfaces available on the system. |
 | 22 | [Resolve](ES22_Resolve/README.md) | Concurrent hostname resolution using threads and networking features. |
-| 23 | [CountDown](ES23_CountDown/README.md) | An introductory exercise in TCP client-server communication and countdown management; the supplied source files are incomplete. |
+| 23 | [CountDown](ES23_CountDown/README.md) | TCP client-server application: the client sends the initial value 100 and the server returns the countdown down to zero, managing each connection through a dedicated thread. |
 | 24 | [LambdaExpressionExample](ES24_LambdaExpressionExample/README.md) | A generic functional interface, lambda expressions and transformation of string array elements. |
 | 25 | [SimpleGUI](ES25_SimpleGUI/README.md) | A Swing graphical interface with a text field, button, label and event handling. |
 | 26 | [SharedBufferSensors](ES26_SharedBufferSensors/README.md) | Five sensor threads generate random values and add them to a synchronized shared buffer. |
