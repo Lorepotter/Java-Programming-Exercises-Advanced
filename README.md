@@ -2,13 +2,13 @@
 
 ## Versione Italiana
 
-### Progettazione Software - linguaggio Java
+### Progettazione Software – linguaggio Java
 
 ### Descrizione
 
 Questa repository raccoglie esercizi e progetti sviluppati in linguaggio **Java** durante il corso universitario di **Progettazione Software**. I progetti sono stati realizzati utilizzando l'ambiente di sviluppo **Eclipse** e sono organizzati in cartelle indipendenti, ciascuna corrispondente a un progetto Eclipse.
 
-La raccolta documenta esercizi dedicati alla progettazione a oggetti e ad alcuni argomenti avanzati del linguaggio Java, tra cui ereditarietà, classi astratte, interfacce, generics, programmazione funzionale, interfacce grafiche, gestione degli eventi, programmazione concorrente e programmazione di rete.
+La raccolta documenta esercizi dedicati alla programmazione a oggetti e ad alcuni argomenti avanzati del linguaggio Java, tra cui ereditarietà, classi astratte, interfacce, generics, programmazione funzionale, interfacce grafiche, gestione degli eventi, programmazione concorrente e programmazione di rete.
 
 ### Informazioni sul corso
 
@@ -16,13 +16,13 @@ La raccolta documenta esercizi dedicati alla progettazione a oggetti e ad alcuni
 - **Corso di laurea:** Ingegneria delle Tecnologie per l'Impresa Digitale
 - **Insegnamento:** Progettazione Software
 - **Anno accademico:** 2024/2025
-- **Periodo:** Secondo anno - Primo semestre
+- **Periodo:** Secondo anno – Primo semestre
 - **Linguaggio:** Java
 - **Ambiente di sviluppo:** Eclipse
 
 ### Struttura della repository
 
-La repository contiene 23 progetti Java indipendenti, ciascuno dedicato a uno specifico esercizio o argomento del corso:
+La repository contiene **26 progetti Java indipendenti**, ciascuno dedicato a uno specifico esercizio o argomento del corso:
 
 ```text
 Java-Programming-Exercises-Advanced/
@@ -50,42 +50,46 @@ Java-Programming-Exercises-Advanced/
 ├── ES20_CalculatorNewVersion/
 ├── ES21_NetworkInterface/
 ├── ES22_Resolve/
-└── ES23_CountDown/
+├── ES23_CountDown/
+├── ES24_LambdaExpressionExample/
+├── ES25_SimpleGUI/
+└── ES26_SharedBufferSensors/
 ```
 
-Ogni cartella `ESxx_NomeProgetto` contiene il relativo progetto Eclipse, il codice sorgente Java nella cartella `src` e un README dedicato. Dove presenti, sono stati mantenuti anche i file di configurazione Eclipse, le librerie e i documenti di supporto.
+Ogni cartella `ESxx_NomeProgetto` contiene il relativo progetto Eclipse e il codice sorgente Java nella cartella `src`. I file di configurazione Eclipse e gli eventuali documenti di supporto sono mantenuti ove presenti.
 
 ### Elenco dei progetti
 
 | N. | Progetto | Descrizione |
 |---:|---|---|
-| 01 | [StringMagic](ES01_StringMagic/README.md) | Esercizio dedicato alle operazioni e alla manipolazione delle stringhe in Java. |
-| 02 | [BankAccountClassic](ES02_BankAccountClassic/README.md) | Modellazione di un conto bancario attraverso una classe, con gestione delle relative operazioni. |
-| 03 | [BankAccountEreditary](ES03_BankAccountEreditary/README.md) | Evoluzione della modellazione dei conti bancari attraverso l'utilizzo dell'ereditarietà. |
-| 04 | [Square](ES04_Square/README.md) | Modellazione di quadrati e utilizzo dell'ereditarietà nella rappresentazione delle figure. |
-| 05 | [Fruits](ES05_Fruits/README.md) | Definizione di una gerarchia di frutti e utilizzo dei generics. |
-| 06 | [Printer](ES06_Printer/README.md) | Utilizzo di interfacce e stampanti generiche per rappresentare operazioni di stampa. |
-| 07 | [Couple](ES07_Couple/README.md) | Realizzazione di una coppia generica di elementi confrontabili. |
-| 08 | [CoupleMixed](ES08_CoupleMixed/README.md) | Realizzazione di una coppia generica che può contenere elementi di tipo differente. |
-| 09 | [CoupleOrdered](ES09_CoupleOrdered/README.md) | Realizzazione di una coppia generica ordinabile attraverso il confronto tra gli elementi. |
-| 10 | [BooksShop](ES10_BooksShop/README.md) | Filtraggio e selezione di libri attraverso predicati e funzioni lambda. |
+| 01 | [StringMagic](ES01_StringMagic/README.md) | Operazioni e manipolazione delle stringhe in Java. |
+| 02 | [BankAccountClassic](ES02_BankAccountClassic/README.md) | Modellazione di un conto bancario e gestione delle relative operazioni. |
+| 03 | [BankAccountEreditary](ES03_BankAccountEreditary/README.md) | Modellazione dei conti bancari attraverso l'ereditarietà. |
+| 04 | [Square](ES04_Square/README.md) | Modellazione di quadrati e utilizzo dell'ereditarietà per rappresentare figure geometriche. |
+| 05 | [Fruits](ES05_Fruits/README.md) | Gerarchia di frutti e utilizzo dei generics. |
+| 06 | [Printer](ES06_Printer/README.md) | Interfacce e stampanti generiche per rappresentare operazioni di stampa. |
+| 07 | [Couple](ES07_Couple/README.md) | Coppia generica di elementi confrontabili. |
+| 08 | [CoupleMixed](ES08_CoupleMixed/README.md) | Coppia generica contenente elementi di tipo differente. |
+| 09 | [CoupleOrdered](ES09_CoupleOrdered/README.md) | Coppia generica ordinabile mediante confronto tra gli elementi. |
+| 10 | [BooksShop](ES10_BooksShop/README.md) | Filtraggio e selezione di libri attraverso predicati ed espressioni lambda. |
 | 11 | [Factory](ES11_Factory/README.md) | Modellazione di prodotti e carrello, con gestione generica degli sconti. |
-| 12 | [Palindrom](ES12_Palindrom/README.md) | Verifica di parole o sequenze palindrome attraverso l'utilizzo di espressioni lambda. |
+| 12 | [Palindrom](ES12_Palindrom/README.md) | Verifica di parole o sequenze palindrome mediante espressioni lambda. |
 | 13 | [ComparateArrays](ES13_ComparateArrays/README.md) | Confronto e ordinamento di array mediante `Comparator` ed espressioni lambda. |
-| 14 | [Window](ES14_Window/README.md) | Realizzazione di una finestra grafica utilizzando Java Swing. |
-| 15 | [BouncingBall](ES15_BouncingBall/README.md) | Realizzazione di un'animazione grafica di una palla rimbalzante. |
-| 16 | [PingPong](ES16_PingPong/README.md) | Introduzione alla programmazione concorrente attraverso thread che simulano un'interazione Ping-Pong. |
+| 14 | [Window](ES14_Window/README.md) | Realizzazione di una finestra grafica con Java Swing. |
+| 15 | [BouncingBall](ES15_BouncingBall/README.md) | Animazione grafica di una palla rimbalzante. |
+| 16 | [PingPong](ES16_PingPong/README.md) | Introduzione alla programmazione concorrente tramite thread che simulano un'interazione Ping-Pong. |
 | 17 | [Counting](ES17_Counting/README.md) | Gestione di un contatore condiviso tra thread e utilizzo della sincronizzazione. |
-| 18 | [PostOffice](ES18_PostOffice/README.md) | Implementazione del modello produttore-consumatore attraverso un buffer condiviso. |
-| 19 | [CalculatorOldVersion](ES19_CalculatorOldVersion/README.md) | Realizzazione di una calcolatrice grafica attraverso una prima versione dell'applicazione. |
-| 20 | [CalculatorNewVersion](ES20_CalculatorNewVersion/README.md) | Evoluzione della calcolatrice grafica, con utilizzo della libreria esterna `exp4j` per la valutazione delle espressioni matematiche. |
+| 18 | [PostOffice](ES18_PostOffice/README.md) | Modello produttore-consumatore attraverso un buffer condiviso. |
+| 19 | [CalculatorOldVersion](ES19_CalculatorOldVersion/README.md) | Prima versione di una calcolatrice grafica. |
+| 20 | [CalculatorNewVersion](ES20_CalculatorNewVersion/README.md) | Calcolatrice grafica con libreria esterna `exp4j` per valutare espressioni matematiche. |
 | 21 | [NetworkInterface](ES21_NetworkInterface/README.md) | Esplorazione e gestione delle interfacce di rete disponibili nel sistema. |
 | 22 | [Resolve](ES22_Resolve/README.md) | Risoluzione concorrente di hostname attraverso thread e funzionalità di rete. |
-| 23 | [CountDown](ES23_CountDown/README.md) | Esercizio introduttivo alla comunicazione client-server tramite TCP e alla gestione di un countdown. I sorgenti ricevuti risultano incompleti. |
+| 23 | [CountDown](ES23_CountDown/README.md) | Esercizio introduttivo alla comunicazione client-server TCP e alla gestione di un conto alla rovescia; i sorgenti ricevuti sono incompleti. |
+| 24 | [LambdaExpressionExample](ES24_LambdaExpressionExample/README.md) | Interfaccia funzionale generica, espressioni lambda e trasformazione degli elementi di un array di stringhe. |
+| 25 | [SimpleGUI](ES25_SimpleGUI/README.md) | Interfaccia grafica Swing con campo di testo, pulsante, etichetta e gestione degli eventi. |
+| 26 | [SharedBufferSensors](ES26_SharedBufferSensors/README.md) | Cinque thread sensore generano valori casuali e li inseriscono in un buffer condiviso protetto da sincronizzazione. |
 
 ### Argomenti principali
-
-La raccolta affronta diversi argomenti relativi alla progettazione e allo sviluppo di applicazioni Java:
 
 - **Programmazione a oggetti:** classi, oggetti, incapsulamento, ereditarietà, polimorfismo e classi astratte.
 - **Generics e interfacce:** parametri di tipo, vincoli sui tipi, `Comparable`, `Comparator` e interfacce generiche.
@@ -99,9 +103,9 @@ La raccolta affronta diversi argomenti relativi alla progettazione e allo svilup
 - **Java** – linguaggio utilizzato per lo sviluppo degli esercizi.
 - **Java SE 17** – versione configurata nei progetti Eclipse.
 - **Eclipse IDE** – ambiente di sviluppo e gestione dei progetti.
-- **Java Swing** – libreria utilizzata per la realizzazione delle interfacce grafiche.
+- **Java Swing** – libreria utilizzata per le interfacce grafiche.
 - **JUnit 5** – framework di test, ove previsto dai singoli progetti.
-- **exp4j** – libreria esterna utilizzata dal progetto `ES20_CalculatorNewVersion` per la valutazione delle espressioni matematiche.
+- **exp4j** – libreria esterna utilizzata da `ES20_CalculatorNewVersion` per la valutazione delle espressioni matematiche.
 
 ### Importazione dei progetti in Eclipse
 
@@ -109,52 +113,50 @@ La raccolta affronta diversi argomenti relativi alla progettazione e allo svilup
 2. Avviare Eclipse e selezionare il workspace desiderato.
 3. Aprire **File → Import… → General → Existing Projects into Workspace**.
 4. Selezionare come directory principale la cartella della repository.
-5. Nell'elenco dei progetti individuati, selezionare i progetti che si desidera importare.
+5. Selezionare i progetti individuati che si desidera importare.
 6. Confermare con **Finish** e attendere la compilazione automatica.
 
-Ogni esercizio è un progetto Eclipse indipendente e può essere importato e gestito separatamente dagli altri.
+Ogni esercizio è un progetto Eclipse indipendente e può essere importato e gestito separatamente.
 
 ### Compilazione ed esecuzione
 
-I progetti sono configurati come progetti Java Eclipse. Dopo l'importazione:
-
 1. Verificare che sia configurato un JDK compatibile con Java SE 17.
 2. Controllare le eventuali dipendenze esterne richieste dal progetto.
-3. Aprire la classe principale o la classe di avvio dell'esercizio desiderato.
+3. Aprire la classe principale o la classe di avvio dell'esercizio.
 4. Selezionare **Run As → Java Application**.
 
-Per i progetti che prevedono test, verificare la configurazione delle relative librerie e utilizzare **Run As → JUnit Test**, ove applicabile.
+Per i progetti che prevedono test, utilizzare **Run As → JUnit Test**, ove applicabile.
 
 ### Dipendenze esterne e note
 
 - La maggior parte degli esercizi utilizza esclusivamente le API standard di Java.
-- Il progetto `ES20_CalculatorNewVersion` utilizza la libreria esterna **exp4j**. Il file JAR non è incluso nell'archivio ricevuto e deve essere aggiunto al Build Path di Eclipse. Il file `.classpath` originale contiene inoltre un percorso assoluto locale che deve essere aggiornato.
-- Il progetto `ES23_CountDown` contiene sorgenti client-server incompleti e non compilabili nella forma ricevuta. La documentazione descrive l'obiettivo apparente dell'esercizio, ma il codice deve essere completato prima dell'esecuzione.
+- `ES20_CalculatorNewVersion` utilizza la libreria esterna **exp4j**. Il JAR non è incluso nell'archivio di origine e deve essere aggiunto al Build Path di Eclipse. Il file `.classpath` originale contiene inoltre un percorso assoluto locale che deve essere aggiornato.
+- `ES23_CountDown` contiene sorgenti client-server incompleti e non compilabili nella forma ricevuta; il codice deve essere completato prima dell'esecuzione.
+- `ES24_LambdaExpressionExample`, `ES25_SimpleGUI` ed `ES26_SharedBufferSensors` includono i rispettivi sorgenti e file di configurazione Eclipse.
 
 ### Documentazione e file inclusi
 
 - I sorgenti Java e i file di configurazione Eclipse sono mantenuti nei rispettivi progetti.
-- Le cartelle `bin` e i file `.class` compilati non sono inclusi, poiché vengono rigenerati da Eclipse durante la compilazione.
-- Le librerie esterne eventualmente presenti nei progetti sono mantenute, ove incluse nell'archivio originale.
-- I documenti e i file di supporto presenti nei singoli progetti sono conservati.
+- Le cartelle `bin` e i file `.class` compilati possono essere rigenerati da Eclipse durante la compilazione.
+- Le librerie esterne e i documenti di supporto sono mantenuti ove presenti nell'archivio.
 - Le impostazioni `.settings` sono mantenute ove presenti.
 - La cartella `.metadata` del workspace Eclipse non fa parte della repository.
 
 ### Note
 
-I README descrivono il comportamento ricavato dai sorgenti e dai file inclusi nell'archivio ricevuto. I progetti sono mantenuti separati e non sono stati fusi in un'unica applicazione.
+La documentazione descrive il comportamento ricavato dai sorgenti e dai file inclusi nella repository. I progetti rimangono indipendenti e non sono stati fusi in un'unica applicazione.
 
 ---
 
 ## English Version
 
-### Software Design - Java Language
+### Software Design – Java Language
 
 ### Description
 
-This repository collects exercises and projects developed in **Java** as part of the university course **Software Design**. The projects were created using the **Eclipse** development environment and are organized into independent folders, each corresponding to an Eclipse project.
+This repository contains exercises and projects developed in **Java** as part of the university course **Software Design**. The projects were created using the **Eclipse** development environment and are organized into independent folders, each corresponding to an Eclipse project.
 
-The collection covers object-oriented design and selected advanced Java topics, including inheritance, abstract classes, interfaces, generics, functional programming, graphical user interfaces, event handling, concurrent programming and network programming.
+The collection covers object-oriented programming and selected advanced Java topics, including inheritance, abstract classes, interfaces, generics, functional programming, graphical user interfaces, event handling, concurrent programming and network programming.
 
 ### Course information
 
@@ -162,13 +164,13 @@ The collection covers object-oriented design and selected advanced Java topics, 
 - **Degree programme:** Digital Business Technologies Engineering
 - **Course:** Software Design
 - **Academic year:** 2024/2025
-- **Period:** Second year - First semester
+- **Period:** Second year – First semester
 - **Language:** Java
 - **Development environment:** Eclipse
 
 ### Repository structure
 
-The repository contains 23 independent Java projects, each dedicated to a specific exercise or topic covered during the course:
+The repository contains **26 independent Java projects**, each dedicated to a specific exercise or course topic:
 
 ```text
 Java-Programming-Exercises-Advanced/
@@ -196,42 +198,46 @@ Java-Programming-Exercises-Advanced/
 ├── ES20_CalculatorNewVersion/
 ├── ES21_NetworkInterface/
 ├── ES22_Resolve/
-└── ES23_CountDown/
+├── ES23_CountDown/
+├── ES24_LambdaExpressionExample/
+├── ES25_SimpleGUI/
+└── ES26_SharedBufferSensors/
 ```
 
-Each `ESxx_ProjectName` folder contains its corresponding Eclipse project, Java source code in the `src` folder and a dedicated README. Eclipse configuration files, libraries and supporting documents have also been retained where available.
+Each `ESxx_ProjectName` folder contains its Eclipse project and Java source code in the `src` folder. Eclipse configuration files and supporting documents are retained where available.
 
 ### Project list
 
 | No. | Project | Description |
 |---:|---|---|
-| 01 | [StringMagic](ES01_StringMagic/README.md) | Exercise focused on string operations and manipulation in Java. |
-| 02 | [BankAccountClassic](ES02_BankAccountClassic/README.md) | Modelling a bank account through a class and managing its related operations. |
-| 03 | [BankAccountEreditary](ES03_BankAccountEreditary/README.md) | Extension of bank account modelling through inheritance. |
+| 01 | [StringMagic](ES01_StringMagic/README.md) | String operations and manipulation in Java. |
+| 02 | [BankAccountClassic](ES02_BankAccountClassic/README.md) | Modelling a bank account and managing its operations. |
+| 03 | [BankAccountEreditary](ES03_BankAccountEreditary/README.md) | Bank account modelling using inheritance. |
 | 04 | [Square](ES04_Square/README.md) | Modelling squares and using inheritance to represent geometric shapes. |
-| 05 | [Fruits](ES05_Fruits/README.md) | Definition of a fruit hierarchy and use of generics. |
-| 06 | [Printer](ES06_Printer/README.md) | Use of interfaces and generic printers to represent printing operations. |
-| 07 | [Couple](ES07_Couple/README.md) | Implementation of a generic pair of comparable elements. |
-| 08 | [CoupleMixed](ES08_CoupleMixed/README.md) | Implementation of a generic pair that can contain elements of different types. |
-| 09 | [CoupleOrdered](ES09_CoupleOrdered/README.md) | Implementation of an orderable generic pair using comparisons between its elements. |
+| 05 | [Fruits](ES05_Fruits/README.md) | A fruit hierarchy and the use of generics. |
+| 06 | [Printer](ES06_Printer/README.md) | Interfaces and generic printers for representing printing operations. |
+| 07 | [Couple](ES07_Couple/README.md) | A generic pair of comparable elements. |
+| 08 | [CoupleMixed](ES08_CoupleMixed/README.md) | A generic pair containing elements of different types. |
+| 09 | [CoupleOrdered](ES09_CoupleOrdered/README.md) | An orderable generic pair using comparisons between its elements. |
 | 10 | [BooksShop](ES10_BooksShop/README.md) | Filtering and selecting books using predicates and lambda expressions. |
-| 11 | [Factory](ES11_Factory/README.md) | Modelling products and a shopping cart, with generic discount management. |
+| 11 | [Factory](ES11_Factory/README.md) | Product and shopping cart modelling, with generic discount management. |
 | 12 | [Palindrom](ES12_Palindrom/README.md) | Checking words or sequences for palindromes using lambda expressions. |
 | 13 | [ComparateArrays](ES13_ComparateArrays/README.md) | Comparing and sorting arrays using `Comparator` and lambda expressions. |
 | 14 | [Window](ES14_Window/README.md) | Creating a graphical window using Java Swing. |
-| 15 | [BouncingBall](ES15_BouncingBall/README.md) | Implementing a graphical bouncing ball animation. |
-| 16 | [PingPong](ES16_PingPong/README.md) | Introduction to concurrent programming through threads simulating a Ping-Pong interaction. |
+| 15 | [BouncingBall](ES15_BouncingBall/README.md) | A graphical bouncing ball animation. |
+| 16 | [PingPong](ES16_PingPong/README.md) | Introduction to concurrency through threads simulating a Ping-Pong interaction. |
 | 17 | [Counting](ES17_Counting/README.md) | Managing a shared counter between threads and using synchronization. |
-| 18 | [PostOffice](ES18_PostOffice/README.md) | Implementing the producer-consumer model through a shared buffer. |
-| 19 | [CalculatorOldVersion](ES19_CalculatorOldVersion/README.md) | Implementation of a graphical calculator in its initial version. |
-| 20 | [CalculatorNewVersion](ES20_CalculatorNewVersion/README.md) | Enhanced version of the graphical calculator, using the external `exp4j` library to evaluate mathematical expressions. |
+| 18 | [PostOffice](ES18_PostOffice/README.md) | The producer-consumer model using a shared buffer. |
+| 19 | [CalculatorOldVersion](ES19_CalculatorOldVersion/README.md) | An initial version of a graphical calculator. |
+| 20 | [CalculatorNewVersion](ES20_CalculatorNewVersion/README.md) | A graphical calculator using the external `exp4j` library to evaluate mathematical expressions. |
 | 21 | [NetworkInterface](ES21_NetworkInterface/README.md) | Exploring and managing the network interfaces available on the system. |
 | 22 | [Resolve](ES22_Resolve/README.md) | Concurrent hostname resolution using threads and networking features. |
-| 23 | [CountDown](ES23_CountDown/README.md) | Introductory exercise on TCP client-server communication and countdown management. The supplied source files are incomplete. |
+| 23 | [CountDown](ES23_CountDown/README.md) | An introductory exercise in TCP client-server communication and countdown management; the supplied source files are incomplete. |
+| 24 | [LambdaExpressionExample](ES24_LambdaExpressionExample/README.md) | A generic functional interface, lambda expressions and transformation of string array elements. |
+| 25 | [SimpleGUI](ES25_SimpleGUI/README.md) | A Swing graphical interface with a text field, button, label and event handling. |
+| 26 | [SharedBufferSensors](ES26_SharedBufferSensors/README.md) | Five sensor threads generate random values and add them to a synchronized shared buffer. |
 
 ### Main topics
-
-The collection covers several topics related to Java application design and development:
 
 - **Object-oriented programming:** classes, objects, encapsulation, inheritance, polymorphism and abstract classes.
 - **Generics and interfaces:** type parameters, bounded types, `Comparable`, `Comparator` and generic interfaces.
@@ -255,37 +261,35 @@ The collection covers several topics related to Java application design and deve
 2. Start Eclipse and select the desired workspace.
 3. Open **File → Import… → General → Existing Projects into Workspace**.
 4. Select the repository folder as the root directory.
-5. Select the projects you want to import from the detected-project list.
+5. Select the detected projects you want to import.
 6. Click **Finish** and wait for Eclipse to build the projects.
 
 Each exercise is an independent Eclipse project and can be imported and managed separately.
 
 ### Building and running
 
-The projects are configured as Eclipse Java projects. After importing:
-
 1. Make sure a JDK compatible with Java SE 17 is configured.
 2. Check any external dependencies required by the project.
 3. Open the main class or entry-point class of the selected exercise.
 4. Select **Run As → Java Application**.
 
-For projects that include tests, check the configuration of the required libraries and use **Run As → JUnit Test**, where applicable.
+For projects that include tests, use **Run As → JUnit Test**, where applicable.
 
 ### External dependencies and notes
 
 - Most exercises use only the standard Java APIs.
-- The `ES20_CalculatorNewVersion` project uses the external **exp4j** library. The JAR file was not included in the supplied archive and must be added to the Eclipse Build Path. The original `.classpath` file also contains a local absolute path that needs to be updated.
-- The `ES23_CountDown` project contains incomplete client-server source files that do not compile as supplied. The documentation describes the apparent exercise goal, but the code must be completed before it can be run.
+- `ES20_CalculatorNewVersion` uses the external **exp4j** library. The JAR file is not included in the original archive and must be added to the Eclipse Build Path. The original `.classpath` file also contains a local absolute path that must be updated.
+- `ES23_CountDown` contains incomplete client-server source files that do not compile as supplied; the code must be completed before it can be run.
+- `ES24_LambdaExpressionExample`, `ES25_SimpleGUI` and `ES26_SharedBufferSensors` include their source files and Eclipse configuration files.
 
 ### Documentation and included files
 
 - Java source files and Eclipse project configuration files are retained in their respective projects.
-- The `bin` folders and compiled `.class` files are not included because Eclipse regenerates them during compilation.
-- External libraries included in the original archive are retained where available.
-- Supporting documents and files supplied with individual projects are preserved.
+- The `bin` folders and compiled `.class` files can be regenerated by Eclipse during compilation.
+- External libraries and supporting documents are retained where available in the archive.
 - Existing `.settings` folders are retained where available.
 - The Eclipse workspace `.metadata` folder is not part of this repository.
 
 ### Notes
 
-The READMEs describe behaviour derived from the source code and files included in the supplied archive. The projects remain independent and have not been merged into a single application.
+This documentation describes behaviour derived from the source code and files included in the repository. The projects remain independent and have not been merged into a single application.
