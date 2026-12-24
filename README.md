@@ -1,4 +1,4 @@
-# Java Programming Exercises – Advanced
+# Java Programming Exercises Collection – Advanced
 
 ## Versione Italiana
 
