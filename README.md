@@ -2,7 +2,7 @@
 
 ## Versione Italiana
 
-### Progettazione Software – linguaggio Java
+### Progettazione Software – Esercizi di Programmazione in Java - Avanzati
 
 ### Descrizione
 
@@ -150,7 +150,7 @@ La documentazione descrive il comportamento ricavato dai sorgenti e dai file inc
 
 ## English Version
 
-### Software Design – Java Language
+### Software Design – Java Programming Exercises - Advanced
 
 ### Description
 
